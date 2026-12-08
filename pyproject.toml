@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "mxraven"
 dynamic = ["version"]
-description = "Python SDK for the mxRaven mail runtime: SMTP submission, signed endpoint verification, notifications, MIME parsing, and recipient feedback."
+description = "Deprecated: renamed to the Corbie Python SDK (corbie)."
 readme = "README.md"
 license = "Apache-2.0"
 license-files = ["LICENSE", "NOTICE"]
@@ -13,7 +13,7 @@ requires-python = ">=3.11"
 authors = [{ name = "SynqronLabs Private Limited" }]
 keywords = ["email", "feedback", "mail", "mxraven", "notifications", "sdk", "smtp", "webhook"]
 classifiers = [
-    "Development Status :: 5 - Production/Stable",
+    "Development Status :: 7 - Inactive",
     "Intended Audience :: Developers",
     "License :: OSI Approved :: Apache Software License",
     "Operating System :: OS Independent",
@@ -34,7 +34,7 @@ dependencies = []
 notify = ["nats-py[aiohttp]>=2.9"]
 
 [project.urls]
-Homepage = "https://github.com/synqronlabs/mxraven-py"
+Homepage = "https://pypi.org/project/corbie/"
 Repository = "https://github.com/synqronlabs/mxraven-py"
 Issues = "https://github.com/synqronlabs/mxraven-py/issues"
 Changelog = "https://github.com/synqronlabs/mxraven-py/blob/main/CHANGELOG.md"

@@ -9,6 +9,13 @@ Entries are assembled from the fragments in `changelog.d/` by
 
 <!-- towncrier release notes start -->
 
+## 1.0.1 - 2026-12-09
+
+### Deprecation
+
+- Renamed to the Corbie Python SDK. Install `corbie` instead. This package
+  receives no further feature releases.
+
 ## 1.0.0 - 2026-11-24
 
 ### Features

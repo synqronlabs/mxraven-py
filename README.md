@@ -1,4 +1,10 @@
-# mxRaven Python SDK
+# mxRaven Python SDK — deprecated
+
+> **This package is renamed.** `mxraven` is the retired mxRaven Python SDK.
+> New projects should install [`corbie`](https://pypi.org/project/corbie/).
+> The Corbie SDK lives at
+> [synqronlabs/corbie-py](https://github.com/synqronlabs/corbie-py).
+> This package receives no further feature releases.
 
 A Python SDK for the mxRaven **mail-facing** runtime surfaces:
 
